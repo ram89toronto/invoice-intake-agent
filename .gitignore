@@ -1,0 +1,34 @@
+# Python cache/compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Packaging/build
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+
+# Runtime output
+output/*
+!output/.gitkeep
